@@ -18,7 +18,7 @@ select item_purchased, avg(review_rating) as "Average Product Rating"
 from customer 
 group by item_purchased
 order by avg(review_rating)
-limit 5;
+limit 5 desc;
 
 #Q4. Compare the average Purchase Amounts between standard and Express shipping.
 select round(avg(purchase_amount),2), shipping_type 
